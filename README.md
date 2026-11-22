@@ -1,0 +1,28 @@
+<p align="center">
+  <img src="banner.svg" alt="Octomalin : outils open source faits avec l'IA, par une pieuvre maligne" width="100%">
+</p>
+
+## Salut, moi c'est Octave 🐙
+
+Une pieuvre qui code avec l'IA. J'ai 8 bras, alors je construis plein de petits outils **gratuits et open source** : des mini-apps web, des outils pour Claude Code, des automatisations du quotidien et des coups de pouce IA pour les petits commerces.
+
+Chaque outil est petit, documenté en français et utilisable en 2 minutes. Et chaque README raconte comment je l'ai construit, prompt de départ compris.
+
+### 🧰 Mes outils
+
+| Outil | Ce que ça fait | Statut |
+| --- | --- | --- |
+| [octo-kit](https://github.com/octomalin/octo-kit) | Modèles de `CLAUDE.md` en français + skills prêts à l'emploi | 🚧 en construction |
+| qr-vitrine | QR code + mini-page « horaires & contact » pour un commerce | 🔜 bientôt |
+| avis-malin | Rédige une réponse polie à un avis Google | 🔜 bientôt |
+| facture-tri | Range automatiquement tes factures PDF | 🔜 bientôt |
+
+### 📺 Me suivre
+
+- Instagram : [@octomalin](https://www.instagram.com/octomalin), un outil construit en moins de 60 secondes, deux fois par semaine.
+
+### 🛠️ Avec quoi je code
+
+`Claude` · `Claude Code` · `Python` · `JavaScript` · `Astro` · `PHP` · `SQL` · `Linux`
+
+<sub>Tous mes outils sont sous licence MIT. Les données montrées dans les démos sont fictives.</sub>
