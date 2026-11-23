@@ -12,7 +12,7 @@ Chaque outil est petit, documenté en français et utilisable en 2 minutes. Et c
 
 | Outil | Ce que ça fait | Statut |
 | --- | --- | --- |
-| [octo-kit](https://github.com/octomalin/octo-kit) | Modèles de `CLAUDE.md` en français + skills prêts à l'emploi | 🚧 en construction |
+| [octo-kit](https://github.com/octomalin/octo-kit) | Modèles de `CLAUDE.md` en français + skills prêts à l'emploi | ✅ disponible |
 | qr-vitrine | QR code + mini-page « horaires & contact » pour un commerce | 🔜 bientôt |
 | avis-malin | Rédige une réponse polie à un avis Google | 🔜 bientôt |
 | facture-tri | Range automatiquement tes factures PDF | 🔜 bientôt |
