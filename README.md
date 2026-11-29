@@ -14,8 +14,8 @@ Chaque outil est petit, documenté en français et utilisable en 2 minutes. Et c
 | --- | --- | --- |
 | [octo-kit](https://github.com/octomalin/octo-kit) | Modèles de `CLAUDE.md` en français + skills prêts à l'emploi | ✅ disponible |
 | [qr-vitrine](https://github.com/octomalin/qr-vitrine) | QR code + mini-page « horaires & contact » pour un commerce | ✅ disponible |
-| avis-malin | Rédige une réponse polie à un avis Google | 🔜 bientôt |
-| facture-tri | Range automatiquement tes factures PDF | 🔜 bientôt |
+| [avis-malin](https://github.com/octomalin/avis-malin) | Rédige une réponse polie à un avis Google | ✅ disponible |
+| [facture-tri](https://github.com/octomalin/facture-tri) | Range automatiquement tes factures PDF | ✅ disponible |
 
 ### 📺 Me suivre
 
