@@ -21,10 +21,12 @@ Chaque outil est petit, documenté en français et utilisable en 2 minutes. Et c
 | [octo-pomodoro](https://github.com/octomalin/octo-pomodoro) | Minuteur Pomodoro 25/5 avec Octave, sans compte | ✅ disponible |
 | [menu-du-jour](https://github.com/octomalin/menu-du-jour) | Ton menu du jour en affiche A4 et en image à partager | ✅ disponible |
 | [octo-mcp-meteo](https://github.com/octomalin/octo-mcp-meteo) | Serveur MCP météo pour Claude, sans clé | ✅ disponible |
+| [mail-zero](https://github.com/octomalin/mail-zero) | Trie ta boîte mail en 4 colonnes, avec résumés et brouillons | ✅ disponible |
 
 ### 📺 Me suivre
 
 - Instagram : [@octomalin](https://www.instagram.com/octomalin), un outil construit en moins de 60 secondes, deux fois par semaine.
+- TikTok : [@octomalin](https://www.tiktok.com/@octomalin), les mêmes réels, côté TikTok.
 
 ### 🛠️ Avec quoi je code
 
