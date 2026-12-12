@@ -7,7 +7,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="google-site-verification" content="690ZBlno4lFgV14gYDtucV1tAJH-dyb3WS9xCsyyqYU" />
   <title>Octomalin : outils gratuits et open source faits avec l'IA</title>
-  <meta name="description" content="Des outils gratuits pour ton commerce et ton quotidien : QR code d'horaires, réponse aux avis, rangement de factures, minuteur. Sans compte, open source.">
+  <meta name="description" content="Des outils gratuits pour ton commerce et ton quotidien : QR code d'horaires, réponse aux avis, devis en PDF, tri des mails. Sans compte, open source.">
   <link rel="canonical" href="https://octomalin.github.io/octomalin/">
   <meta name="theme-color" content="#0E1B2C">
   <link rel="icon" href="img/octave-neutre.svg" type="image/svg+xml">
@@ -50,7 +50,10 @@
           {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "avis-malin", "description": "Réponse polie à un avis client en 30 secondes : modèles sans IA ou réponse sur mesure avec ta clé Claude.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Navigateur web", "url": "https://octomalin.github.io/avis-malin/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}},
           {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "facture-tri", "description": "Range tes factures PDF par année, mois et fournisseur en une commande, 100 % en local.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux (Python 3.8+)", "url": "https://github.com/octomalin/facture-tri", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}},
           {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareApplication", "name": "octo-pomodoro", "description": "Minuteur Pomodoro 25/5 avec Octave la pieuvre, durées réglables, sans compte ni pistage.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Navigateur web", "url": "https://octomalin.github.io/octo-pomodoro/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}},
-          {"@type": "ListItem", "position": 6, "item": {"@type": "SoftwareApplication", "name": "menu-du-jour", "description": "Tape tes plats, obtiens une affiche A4 à imprimer et une image à partager.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Navigateur web", "url": "https://octomalin.github.io/menu-du-jour/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}}
+          {"@type": "ListItem", "position": 6, "item": {"@type": "SoftwareApplication", "name": "menu-du-jour", "description": "Tape tes plats, obtiens une affiche A4 à imprimer et une image à partager.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Navigateur web", "url": "https://octomalin.github.io/menu-du-jour/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}},
+          {"@type": "ListItem", "position": 7, "item": {"@type": "SoftwareApplication", "name": "octo-mcp-meteo", "description": "Un petit serveur MCP météo en un seul fichier Python commenté, pour apprendre à donner un nouvel outil à Claude. Sans clé API.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux (Python 3.10+)", "url": "https://github.com/octomalin/octo-mcp-meteo", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}},
+          {"@type": "ListItem", "position": 8, "item": {"@type": "SoftwareApplication", "name": "mail-zero", "description": "Importe tes mails : ils sont rangés en 4 colonnes (urgent, à répondre, à lire, à archiver), avec un résumé et un brouillon de réponse.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Navigateur web", "url": "https://octomalin.github.io/mail-zero/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}},
+          {"@type": "ListItem", "position": 9, "item": {"@type": "SoftwareApplication", "name": "devis-flash", "description": "Tes prestations deviennent un devis propre : totaux calculés (remise, TVA, TTC, acompte) et vrai PDF A4, 100 % dans le navigateur.", "applicationCategory": "BusinessApplication", "operatingSystem": "Navigateur web", "url": "https://octomalin.github.io/devis-flash/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}}
         ]
       }
     ]
@@ -157,13 +160,34 @@
               <p class="carte__liens"><a href="https://octomalin.github.io/menu-du-jour/">Utiliser<span class="vh"> menu-du-jour</span></a> <a href="https://github.com/octomalin/menu-du-jour">Dépôt GitHub<span class="vh"> de menu-du-jour</span></a></p>
             </div>
           </li>
-          <li class="carte carte--bientot">
+          <li class="carte">
             <img class="carte__image" src="img/octo-mcp-meteo.webp" alt="octo-mcp-meteo dans un terminal : météo d'une ville fictive" width="640" height="400" loading="lazy">
             <div class="carte__corps">
-              <p class="badge badge--bientot">Bientôt</p>
+              <p class="badge badge--dispo">Disponible</p>
               <h3>octo-mcp-meteo</h3>
-              <p>Un petit serveur MCP météo, en un seul fichier Python commenté, pour apprendre à donner un nouvel outil à Claude. Sans clé API.</p>
-              <p class="carte__meta">Pour Claude Code · Licence MIT · pas encore disponible</p>
+              <p>Un petit serveur MCP météo, en un seul fichier Python commenté, pour apprendre à donner un nouvel outil à Claude. Sans clé API ni dépendance.</p>
+              <p class="carte__meta">Pour Claude Code · Licence MIT</p>
+              <p class="carte__liens"><a href="https://github.com/octomalin/octo-mcp-meteo">Dépôt GitHub<span class="vh"> d'octo-mcp-meteo</span></a></p>
+            </div>
+          </li>
+          <li class="carte">
+            <img class="carte__image" src="img/mail-zero.webp" alt="mail-zero : des mails de démo rangés en 4 colonnes" width="640" height="400" loading="lazy">
+            <div class="carte__corps">
+              <p class="badge badge--dispo">Disponible</p>
+              <h3>mail-zero</h3>
+              <p>Importe tes mails : ils sont rangés en 4 colonnes (urgent, à répondre, à lire, à archiver), résumés en une phrase, avec un brouillon de réponse. Tri hors ligne, ou plus fin avec ta propre clé Claude.</p>
+              <p class="carte__meta">Dans le navigateur · Licence MIT</p>
+              <p class="carte__liens"><a href="https://octomalin.github.io/mail-zero/">Utiliser<span class="vh"> mail-zero</span></a> <a href="https://github.com/octomalin/mail-zero">Dépôt GitHub<span class="vh"> de mail-zero</span></a></p>
+            </div>
+          </li>
+          <li class="carte">
+            <img class="carte__image" src="img/devis-flash.webp" alt="devis-flash : le formulaire des prestations et l'aperçu du devis d'un atelier fictif" width="640" height="400" loading="lazy">
+            <div class="carte__corps">
+              <p class="badge badge--dispo">Disponible</p>
+              <h3>devis-flash</h3>
+              <p>Tape tes prestations : remise, TVA, total TTC et acompte se calculent tout seuls, et tu télécharges un vrai PDF A4. 100 % dans ton navigateur, sans IA.</p>
+              <p class="carte__meta">Dans le navigateur · Licence MIT</p>
+              <p class="carte__liens"><a href="https://octomalin.github.io/devis-flash/">Utiliser<span class="vh"> devis-flash</span></a> <a href="https://github.com/octomalin/devis-flash">Dépôt GitHub<span class="vh"> de devis-flash</span></a></p>
             </div>
           </li>
         </ul>
@@ -180,7 +204,7 @@
         </details>
         <details>
           <summary>Mes données sont-elles envoyées quelque part ?</summary>
-          <p>Les outils web tournent dans ton navigateur, sans serveur ni base de données, et sans outil de mesure d'audience. Seule exception, et seulement si tu le choisis : avis-malin peut envoyer l'avis à l'API de Claude avec ta propre clé (gardée dans l'onglet, jamais enregistrée). octo-mcp-meteo, lui, envoie seulement le nom de la ville au service météo Open-Meteo.</p>
+          <p>Les outils web tournent dans ton navigateur, sans serveur ni base de données, et sans outil de mesure d'audience. Seule exception, et seulement si tu le choisis : avis-malin et mail-zero peuvent envoyer le texte à l'API de Claude avec ta propre clé (gardée dans l'onglet, jamais enregistrée). octo-mcp-meteo, lui, envoie seulement le nom de la ville au service météo Open-Meteo.</p>
         </details>
         <details>
           <summary>Puis-je regarder le code, le copier ou l'améliorer ?</summary>

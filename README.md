@@ -22,6 +22,7 @@ Chaque outil est petit, documenté en français et utilisable en 2 minutes. Et c
 | [menu-du-jour](https://github.com/octomalin/menu-du-jour) | Ton menu du jour en affiche A4 et en image à partager | ✅ disponible |
 | [octo-mcp-meteo](https://github.com/octomalin/octo-mcp-meteo) | Serveur MCP météo pour Claude, sans clé | ✅ disponible |
 | [mail-zero](https://github.com/octomalin/mail-zero) | Trie ta boîte mail en 4 colonnes, avec résumés et brouillons | ✅ disponible |
+| [devis-flash](https://github.com/octomalin/devis-flash) | Un devis propre en PDF : totaux, TVA et acompte calculés | ✅ disponible |
 
 ### 📺 Me suivre
 
